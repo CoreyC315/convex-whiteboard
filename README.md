@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Nuxt Minimal Starter
 
 Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
@@ -73,3 +74,7 @@ bun run preview
 ```
 
 Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+=======
+# convex-whiteboard
+A drawing board that uses convex to sync up the lines with each other so that it is collaborative and updates in real time.
+>>>>>>> dc72b4bdbcdde85057668d5145241b9363fbcb37

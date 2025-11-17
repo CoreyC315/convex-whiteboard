@@ -1,7 +1,7 @@
 <script setup lang="ts">
 // --- NEW: Import Convex tools ---
 import { ref, onMounted, watchEffect } from "vue";
-import { api } from "../convex/_generated/api"; // Make sure this path is correct!
+import { api } from "../convex/_generated/api";
 import { useConvexQuery, useConvexMutation } from "convex-vue";
 
 // --- STATE (Types are the same) ---
